@@ -1,0 +1,170 @@
+{
+  "time": "2026-11-30T14:30:00",
+  "mode": "execute",
+  "notes": [
+    "Claude 的指令被拒绝：股票合计 40% 不在今天基准允许的 65%–75% 之间；债券合计 50% 不在今天基准允许的 15%–25% 之间。用今天的规则基准",
+    "最大偏离 2.5%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.7,
+    "US.SCHZ": 0.2,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998084.556,
+    "us_cash": 998084.556,
+    "usd_net_cash_power": null,
+    "power": 1997971.67,
+    "total_assets": 999887.114
+  },
+  "ledger_mode": "orders",
+  "nav": 1904.83,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "above",
+    "targets": {
+      "US.SCHB": 0.7,
+      "US.SCHZ": 0.2,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.65,
+        0.75
+      ],
+      "bond": [
+        0.15,
+        0.25
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "guards": {
+    "trend": {
+      "price": 28.2501,
+      "sma": 28.1147,
+      "below": false
+    },
+    "stock_cap": 1.0,
+    "drawdown_brake": false
+  },
+  "daily_used": 1123.95,
+  "prices": {
+    "US.SCHB": 28.2501,
+    "US.SCHZ": 22.4901,
+    "US.SCHF": 26.085,
+    "US.SCHO": 23.955,
+    "US.GLDM": 71.815
+  },
+  "ledger_cash": 101.85,
+  "holdings": {
+    "US.SCHB": 46.0,
+    "US.SCHZ": 16.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998084.556,
+  "managed_value": 1904.83,
+  "weights": {
+    "US.SCHB": 0.6822,
+    "US.SCHZ": 0.1889,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0754
+  },
+  "max_drift": 0.0246,
+  "drawdown": 0.0533,
+  "market_state": "AFTERNOON",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-11",
+      "weights": {
+        "US.XLV": 0.3443,
+        "US.XLE": 0.3126,
+        "US.XLF": 0.3431
+      },
+      "value": 1957.57
+    },
+    "claude_stocks": {
+      "since": "2026-11-30",
+      "weights": {
+        "US.JPM": 0.1501,
+        "US.GOOGL": 0.1221,
+        "US.XOM": 0.0894,
+        "US.LLY": 0.1304,
+        "US.MSFT": 0.0984,
+        "US.RTX": 0.11,
+        "US.WMT": 0.1301,
+        "US.PG": 0.1296,
+        "US.JNJ": 0.0397
+      },
+      "value": 2047.4
+    },
+    "claude_sectors": {
+      "since": "2026-11-30",
+      "weights": {
+        "US.XLF": 0.2502,
+        "US.XLV": 0.1996,
+        "US.XLE": 0.1496,
+        "US.XLI": 0.1503,
+        "US.XLK": 0.1506,
+        "US.XLP": 0.0996
+      },
+      "value": 1968.98
+    },
+    "claude_stocks_daily": {
+      "since": "2026-11-30",
+      "weights": {
+        "US.JPM": 0.1202,
+        "US.GOOGL": 0.0815,
+        "US.XOM": 0.0994,
+        "US.LLY": 0.1305,
+        "US.MSFT": 0.0985,
+        "US.RTX": 0.1101,
+        "US.WMT": 0.1302,
+        "US.PG": 0.1297,
+        "US.GS": 0.0701,
+        "US.JNJ": 0.0298
+      },
+      "value": 2035.16
+    }
+  },
+  "strategies": {
+    "fixed_100": 1900.29,
+    "fixed_80_20": 1929.05,
+    "fixed_60_40": 1957.81,
+    "fixed_50_50": 1972.19,
+    "trend_100": 1846.13,
+    "trend_80_30": 1902.38,
+    "dual_momentum": 1900.29,
+    "vol_target": 1927.41,
+    "risk_parity": 2008.23,
+    "baseline": 1900.65,
+    "intraday": 1793.54,
+    "nasdaq_100": 1757.72,
+    "sp500_2x": 1753.15,
+    "three_fund": 1941.21,
+    "permanent": 1934.0,
+    "dividend": 2147.12,
+    "managed_futures": 1940.87,
+    "sector_momentum": 1957.57,
+    "claude_stocks": 2047.4,
+    "claude_sectors": 1968.98,
+    "claude_stocks_daily": 2035.16
+  },
+  "benchmark_value": 1957.81
+}
