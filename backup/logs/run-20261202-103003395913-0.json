@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-02T10:30:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-02 的指令",
+    "最大偏离 4.0%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.68,
+    "US.SCHZ": 0.18,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.04,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998085.834,
+    "us_cash": 998085.834,
+    "usd_net_cash_power": null,
+    "power": 1997979.208,
+    "total_assets": 999893.374
+  },
+  "ledger_mode": "orders",
+  "nav": 1909.13,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "above",
+    "targets": {
+      "US.SCHB": 0.7,
+      "US.SCHZ": 0.2,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.65,
+        0.75
+      ],
+      "bond": [
+        0.15,
+        0.25
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-02",
+    "rationale": "昨天（12-01）美股延续反弹：标普 500 涨约 0.8%，收在约 7,402–7,404，科技领涨；VIX 约 21，和前一天持平略降；黄金约 3,630–3,645 美元；今晨有油轮遭袭的消息推升油价（以上来自第三方媒体的标题和摘要，没有打开原文交叉核对）。利率方面：10 年期美债收益率重新升破 5%（约 5.03%），ISM 制造业 PMI 55.4，略高于预期的 55.0，JOLTS 职位空缺 774 万高于预期，数据偏强，12 月 8–9 日议息会议加息 25 个基点的概率仍在 95% 以上，今天有 ADP，周五是非农就业。账户目前股票约 68.6%、债券约 18.6%、黄金约 7.5%，规则基准是 70/20/10（SCHB 28.49 在均线 28.12 上方约 1.3%，缓冲依然偏薄）。收益率冲到 5%、加息近乎确定，综合债（SCHZ，久期约 6 年）短期更容易受压，所以今天只做很小的防御：股票 68%，债券合计 22% 但拆成 SCHZ 18%、SCHO 4%（SCHO 是 1–3 年短债），黄金 10%，不动 SCHF。和当前持仓最大偏离约 4 个百分点，低于 5% 的调仓阈值，预计不会产生交易。风险：非农数据和 12 月议息结果；若 SCHB 跌回均线下，护栏会再次触发。标准档，实际搜索 8 次，尝试打开网页 4 篇，其中只有 1 篇（ISM 数据页）成功，其余 3 篇（收盘汇报、CNBC 国债收益率、Benzinga 盘前）读取失败，所以收益率、VIX、黄金和油价主要来自搜索结果标题与摘要，信用利差和海外市场没有拿到可靠数据。"
+  },
+  "guards": {
+    "trend": {
+      "price": 28.42,
+      "sma": 28.1331,
+      "below": false
+    },
+    "stock_cap": 1.0,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 28.42,
+    "US.SCHZ": 22.2495,
+    "US.SCHF": 26.445,
+    "US.SCHO": 23.8322,
+    "US.GLDM": 71.985
+  },
+  "ledger_cash": 101.85,
+  "holdings": {
+    "US.SCHB": 46.0,
+    "US.SCHZ": 16.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998085.834,
+  "managed_value": 1909.13,
+  "weights": {
+    "US.SCHB": 0.6848,
+    "US.SCHZ": 0.1865,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0754
+  },
+  "max_drift": 0.04,
+  "drawdown": 0.0511,
+  "market_state": "AFTERNOON",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3333,
+        "US.XLF": 0.3333,
+        "US.XLP": 0.3333
+      },
+      "value": 1981.7
+    },
+    "claude_stocks": {
+      "since": "2026-11-30",
+      "weights": {
+        "US.JPM": 0.151,
+        "US.GOOGL": 0.1212,
+        "US.XOM": 0.0906,
+        "US.LLY": 0.1323,
+        "US.MSFT": 0.095,
+        "US.RTX": 0.1126,
+        "US.WMT": 0.1286,
+        "US.PG": 0.1295,
+        "US.JNJ": 0.0392
+      },
+      "value": 2053.24
+    },
+    "claude_sectors": {
+      "since": "2026-11-30",
+      "weights": {
+        "US.XLF": 0.249,
+        "US.XLV": 0.1983,
+        "US.XLE": 0.1523,
+        "US.XLI": 0.1524,
+        "US.XLK": 0.1492,
+        "US.XLP": 0.0988
+      },
+      "value": 1990.7
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-02",
+      "weights": {
+        "US.JPM": 0.12,
+        "US.GOOGL": 0.08,
+        "US.XOM": 0.1,
+        "US.LLY": 0.13,
+        "US.MSFT": 0.1,
+        "US.RTX": 0.11,
+        "US.WMT": 0.13,
+        "US.PG": 0.13,
+        "US.GS": 0.07,
+        "US.JNJ": 0.03
+      },
+      "value": 2044.65
+    }
+  },
+  "strategies": {
+    "fixed_100": 1911.72,
+    "fixed_80_20": 1933.82,
+    "fixed_60_40": 1955.92,
+    "fixed_50_50": 1966.97,
+    "trend_100": 1857.24,
+    "trend_80_30": 1907.48,
+    "dual_momentum": 1911.72,
+    "vol_target": 1925.83,
+    "risk_parity": 1994.66,
+    "baseline": 1905.05,
+    "intraday": 1797.41,
+    "nasdaq_100": 1767.24,
+    "sp500_2x": 1771.09,
+    "three_fund": 1945.66,
+    "permanent": 1924.76,
+    "dividend": 2157.06,
+    "managed_futures": 1944.12,
+    "sector_momentum": 1981.7,
+    "claude_stocks": 2053.24,
+    "claude_sectors": 1990.7,
+    "claude_stocks_daily": 2044.65
+  },
+  "benchmark_value": 1955.92
+}
