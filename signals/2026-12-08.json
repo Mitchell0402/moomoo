@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHF": 0.0,
+    "US.SCHZ": 0.5,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "12-07 美股收盘 SCHB 27.83，仍低于约 10 个月均线 28.16，趋势护栏继续生效，股票上限 40%。搜索结果标题显示：科技股连续两天大跌（特斯拉约 -10%、英伟达连跌四天、费城半导体指数跌破 9000），今天盘前期货小幅回升；明天（12-09）美联储预计加息 25 个基点，周四 CPI 预期整体持平、核心偏温和，周五有政府拨款截止日；油价隔夜跌超 2%，黄金小幅回落。离均线还差约 1.2%，一旦收盘站回均线，范围会变成 65–75%，今天的指令按设计会被拒绝，这是预期内的；议息和 CPI 前不做主观调整，直接写规则基准 40/50/10。本次为标准档，搜索 3 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。",
+  "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+    "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/",
+    "https://www.fxbrokertrust.com/insights/dec-8-market-wrap-gold-eases-off-twoweek-high-oil-falls-over-2-ahead-of-fed-hike"
+  ]
+}
