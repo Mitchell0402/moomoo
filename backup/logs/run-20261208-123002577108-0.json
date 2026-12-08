@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-08T12:30:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-08 的指令",
+    "最大偏离 2.1%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998084.169,
+    "us_cash": 998084.169,
+    "usd_net_cash_power": null,
+    "power": 1997959.407,
+    "total_assets": 999875.238
+  },
+  "ledger_mode": "orders",
+  "nav": 1892.87,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-08",
+    "rationale": "12-07 美股收盘 SCHB 27.83，仍低于约 10 个月均线 28.16，趋势护栏继续生效，股票上限 40%。搜索结果标题显示：科技股连续两天大跌（特斯拉约 -10%、英伟达连跌四天、费城半导体指数跌破 9000），今天盘前期货小幅回升；明天（12-09）美联储预计加息 25 个基点，周四 CPI 预期整体持平、核心偏温和，周五有政府拨款截止日；油价隔夜跌超 2%，黄金小幅回落。离均线还差约 1.2%，一旦收盘站回均线，范围会变成 65–75%，今天的指令按设计会被拒绝，这是预期内的；议息和 CPI 前不做主观调整，直接写规则基准 40/50/10。本次为标准档，搜索 3 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。"
+  },
+  "guards": {
+    "trend": {
+      "price": 27.845,
+      "sma": 28.1685,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 27.845,
+    "US.SCHZ": 22.375,
+    "US.SCHF": 26.235,
+    "US.SCHO": 23.88,
+    "US.GLDM": 74.675
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998084.169,
+  "managed_value": 1892.87,
+  "weights": {
+    "US.SCHB": 0.3825,
+    "US.SCHZ": 0.4846,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0789
+  },
+  "max_drift": 0.0211,
+  "drawdown": 0.0592,
+  "market_state": "AFTERNOON",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3369,
+        "US.XLF": 0.3262,
+        "US.XLP": 0.3369
+      },
+      "value": 1972.87
+    },
+    "claude_stocks": {
+      "since": "2026-12-07",
+      "weights": {
+        "US.JPM": 0.147,
+        "US.GOOGL": 0.1189,
+        "US.XOM": 0.0897,
+        "US.LLY": 0.1312,
+        "US.MSFT": 0.1035,
+        "US.RTX": 0.1091,
+        "US.WMT": 0.1302,
+        "US.PG": 0.1302,
+        "US.JNJ": 0.0402
+      },
+      "value": 2030.84
+    },
+    "claude_sectors": {
+      "since": "2026-12-07",
+      "weights": {
+        "US.XLF": 0.2485,
+        "US.XLV": 0.2014,
+        "US.XLE": 0.1495,
+        "US.XLI": 0.1488,
+        "US.XLK": 0.152,
+        "US.XLP": 0.0998
+      },
+      "value": 1958.45
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-08",
+      "weights": {
+        "US.JPM": 0.1189,
+        "US.GOOGL": 0.0802,
+        "US.XOM": 0.1004,
+        "US.LLY": 0.1299,
+        "US.MSFT": 0.1005,
+        "US.RTX": 0.1101,
+        "US.WMT": 0.1299,
+        "US.PG": 0.1301,
+        "US.GS": 0.0697,
+        "US.JNJ": 0.0302
+      },
+      "value": 2017.44
+    }
+  },
+  "strategies": {
+    "fixed_100": 1873.04,
+    "fixed_80_20": 1905.16,
+    "fixed_60_40": 1937.28,
+    "fixed_50_50": 1953.33,
+    "trend_100": 1829.64,
+    "trend_80_30": 1883.75,
+    "dual_momentum": 1873.04,
+    "vol_target": 1907.05,
+    "risk_parity": 1993.58,
+    "baseline": 1890.22,
+    "intraday": 1785.62,
+    "nasdaq_100": 1724.7,
+    "sp500_2x": 1696.04,
+    "three_fund": 1926.56,
+    "permanent": 1938.9,
+    "dividend": 2149.83,
+    "managed_futures": 1921.89,
+    "sector_momentum": 1972.87,
+    "claude_stocks": 2030.84,
+    "claude_sectors": 1958.45,
+    "claude_stocks_daily": 2017.44
+  },
+  "benchmark_value": 1937.28
+}
