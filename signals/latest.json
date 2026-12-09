@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "targets": {
     "US.SCHB": 0.4,
     "US.SCHF": 0.0,
@@ -7,10 +7,11 @@
     "US.SCHO": 0.0,
     "US.GLDM": 0.1
   },
-  "rationale": "12-07 美股收盘 SCHB 27.83，仍低于约 10 个月均线 28.16，趋势护栏继续生效，股票上限 40%。搜索结果标题显示：科技股连续两天大跌（特斯拉约 -10%、英伟达连跌四天、费城半导体指数跌破 9000），今天盘前期货小幅回升；明天（12-09）美联储预计加息 25 个基点，周四 CPI 预期整体持平、核心偏温和，周五有政府拨款截止日；油价隔夜跌超 2%，黄金小幅回落。离均线还差约 1.2%，一旦收盘站回均线，范围会变成 65–75%，今天的指令按设计会被拒绝，这是预期内的；议息和 CPI 前不做主观调整，直接写规则基准 40/50/10。本次为标准档，搜索 3 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。",
+  "rationale": "12-08 标普 500 收涨约 0.48% 到 7,257，科技股反弹，但盘前期货又跌约 0.65%，VIX 约 22。今天（12-09）是议息日，市场几乎全部押美联储加息 25 个基点（概率约 98%），关键在点阵图和发布会措辞；周四 CPI、周五政府拨款截止日也在后面。最近一次状态（12-08 14:30）SCHB 约 27.94，仍低于约 10 个月均线 28.17，趋势护栏继续生效，股票上限 40%；今天期货偏弱，收盘站回均线的可能性不大，若站回，今天的指令按设计会被拒绝、改用新基准。议息结果出来前不做主观调整，直接写规则基准 40/50/10。今天是议息日，用加查档：搜索 4 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。",
   "sources": [
-    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-    "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/",
-    "https://www.fxbrokertrust.com/insights/dec-8-market-wrap-gold-eases-off-twoweek-high-oil-falls-over-2-ahead-of-fed-hike"
+    "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026",
+    "https://unusualwhales.com/news/fed-decision-preview-quarter-point-hike-odds-dot-plot-2026-12-08",
+    "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/",
+    "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
   ]
 }
