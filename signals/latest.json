@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "targets": {
     "US.SCHB": 0.4,
     "US.SCHF": 0.0,
@@ -7,11 +7,10 @@
     "US.SCHO": 0.0,
     "US.GLDM": 0.1
   },
-  "rationale": "12-08 标普 500 收涨约 0.48% 到 7,257，科技股反弹，但盘前期货又跌约 0.65%，VIX 约 22。今天（12-09）是议息日，市场几乎全部押美联储加息 25 个基点（概率约 98%），关键在点阵图和发布会措辞；周四 CPI、周五政府拨款截止日也在后面。最近一次状态（12-08 14:30）SCHB 约 27.94，仍低于约 10 个月均线 28.17，趋势护栏继续生效，股票上限 40%；今天期货偏弱，收盘站回均线的可能性不大，若站回，今天的指令按设计会被拒绝、改用新基准。议息结果出来前不做主观调整，直接写规则基准 40/50/10。今天是议息日，用加查档：搜索 4 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。",
+  "rationale": "12-09 美联储一致同意加息 25 个基点，点阵图暗示 2027 年还有两次加息，长债收益率反而回落，标普 500 收盘基本持平；今天（12-10）早上期货下跌约 0.6%，等着 11 月 CPI（预期整体持平、核心 +0.2%，同比约 2.9%）。最近一次状态（12-09 16:10）SCHB 27.88，仍低于约 10 个月均线 28.08，差约 0.7%，趋势护栏继续生效，股票上限 40%；若今天收盘站回均线，指令按设计会被拒绝、改用新基准。CPI 公布前不做主观调整，直接写规则基准 40/50/10；周五还有政府拨款截止日。今天公布 CPI，用加查档：搜索 3 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。",
   "sources": [
-    "https://portfolio-terminal.com/markets/stock-market-close/december-8-2026",
-    "https://unusualwhales.com/news/fed-decision-preview-quarter-point-hike-odds-dot-plot-2026-12-08",
-    "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/",
-    "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+    "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+    "https://premarketdaily.com/2026/12/10/sp-500-futures-test-7221-as-cpi-arrives-to-settle-the-fed-debate/"
   ]
 }
