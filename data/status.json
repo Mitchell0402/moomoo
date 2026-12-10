@@ -1,12 +1,12 @@
 {
  "host": "PC",
- "time": "2026-12-10T10:30:00",
+ "time": "2026-12-10T12:30:01",
  "trd_env": "SIMULATE",
- "managed_value": 1883.86,
- "benchmark_value": 1923.78,
- "nav": 1883.86,
+ "managed_value": 1879.22,
+ "benchmark_value": 1917.63,
+ "nav": 1879.22,
  "net_deposits": 0.0,
- "drawdown": 0.0637,
+ "drawdown": 0.066,
  "holdings": {
   "US.SCHB": 26.0,
   "US.SCHZ": 41.0,
@@ -15,11 +15,11 @@
   "US.GLDM": 2.0
  },
  "weights": {
-  "US.SCHB": 0.3791,
-  "US.SCHZ": 0.4879,
+  "US.SCHB": 0.3775,
+  "US.SCHZ": 0.4899,
   "US.SCHF": 0.0,
   "US.SCHO": 0.0,
-  "US.GLDM": 0.0787
+  "US.GLDM": 0.0782
  },
  "targets": {
   "US.SCHB": 0.4,
@@ -30,36 +30,36 @@
  },
  "notes": [
   "采用 Claude 2026-12-10 的指令",
-  "最大偏离 2.1%，未超过 5%，今天不交易"
+  "最大偏离 2.2%，未超过 5%，今天不交易"
  ],
  "orders": [],
  "strategies": {
-  "fixed_100": 1847.82,
-  "fixed_80_20": 1885.8,
-  "fixed_60_40": 1923.78,
-  "fixed_50_50": 1942.78,
-  "trend_100": 1833.33,
-  "trend_80_30": 1878.83,
-  "dual_momentum": 1847.82,
-  "vol_target": 1893.51,
-  "risk_parity": 1990.36,
-  "baseline": 1880.57,
-  "intraday": 1785.96,
-  "nasdaq_100": 1718.16,
-  "sp500_2x": 1662.47,
-  "three_fund": 1904.13,
-  "permanent": 1932.09,
-  "dividend": 2088.17,
-  "managed_futures": 1910.97,
-  "sector_momentum": 1936.73,
-  "claude_stocks": 1998.58,
-  "claude_sectors": 1934.1,
-  "claude_stocks_daily": 1990.23
+  "fixed_100": 1835.37,
+  "fixed_80_20": 1876.5,
+  "fixed_60_40": 1917.63,
+  "fixed_50_50": 1938.19,
+  "trend_100": 1836.28,
+  "trend_80_30": 1877.22,
+  "dual_momentum": 1835.37,
+  "vol_target": 1887.32,
+  "risk_parity": 1989.72,
+  "baseline": 1875.43,
+  "intraday": 1773.93,
+  "nasdaq_100": 1703.86,
+  "sp500_2x": 1635.3,
+  "three_fund": 1896.41,
+  "permanent": 1926.72,
+  "dividend": 2083.34,
+  "managed_futures": 1905.51,
+  "sector_momentum": 1925.86,
+  "claude_stocks": 1984.44,
+  "claude_sectors": 1925.26,
+  "claude_stocks_daily": 1977.41
  },
  "guards": {
   "trend": {
-   "price": 27.4701,
-   "sma": 28.0863,
+   "price": 27.285,
+   "sma": 28.0855,
    "below": true
   },
   "stock_cap": 0.4,
@@ -95,54 +95,54 @@
   "sector_momentum": {
    "since": "2026-12",
    "weights": {
-    "US.XLV": 0.3353,
-    "US.XLF": 0.3292,
-    "US.XLP": 0.3355
+    "US.XLV": 0.3355,
+    "US.XLF": 0.3287,
+    "US.XLP": 0.3357
    },
-   "value": 1936.73
+   "value": 1925.86
   },
   "claude_stocks": {
    "since": "2026-12-07",
    "weights": {
-    "US.JPM": 0.1494,
-    "US.GOOGL": 0.1169,
-    "US.XOM": 0.0904,
-    "US.LLY": 0.1297,
-    "US.MSFT": 0.1017,
-    "US.RTX": 0.1115,
-    "US.WMT": 0.1298,
-    "US.PG": 0.1309,
+    "US.JPM": 0.149,
+    "US.GOOGL": 0.1162,
+    "US.XOM": 0.0912,
+    "US.LLY": 0.1294,
+    "US.MSFT": 0.1006,
+    "US.RTX": 0.112,
+    "US.WMT": 0.1307,
+    "US.PG": 0.1311,
     "US.JNJ": 0.0398
    },
-   "value": 1998.58
+   "value": 1984.44
   },
   "claude_sectors": {
    "since": "2026-12-07",
    "weights": {
-    "US.XLF": 0.2493,
-    "US.XLV": 0.1992,
-    "US.XLE": 0.1497,
-    "US.XLI": 0.1496,
-    "US.XLK": 0.1534,
-    "US.XLP": 0.0988
+    "US.XLF": 0.2487,
+    "US.XLV": 0.1991,
+    "US.XLE": 0.1511,
+    "US.XLI": 0.1499,
+    "US.XLK": 0.1525,
+    "US.XLP": 0.0987
    },
-   "value": 1934.1
+   "value": 1925.26
   },
   "claude_stocks_daily": {
    "since": "2026-12-10",
    "weights": {
-    "US.JPM": 0.12,
-    "US.GOOGL": 0.08,
-    "US.XOM": 0.1,
-    "US.LLY": 0.13,
-    "US.MSFT": 0.1,
-    "US.RTX": 0.11,
-    "US.WMT": 0.13,
-    "US.PG": 0.13,
-    "US.GS": 0.07,
+    "US.JPM": 0.1196,
+    "US.GOOGL": 0.0795,
+    "US.XOM": 0.1008,
+    "US.LLY": 0.1297,
+    "US.MSFT": 0.0989,
+    "US.RTX": 0.1104,
+    "US.WMT": 0.1308,
+    "US.PG": 0.1301,
+    "US.GS": 0.0702,
     "US.JNJ": 0.03
    },
-   "value": 1990.23
+   "value": 1977.41
   }
  },
  "current_targets": {
@@ -678,7 +678,7 @@
    ],
    [
     "2026-12-10",
-    27.4701
+    27.285
    ]
   ],
   "US.SCHZ": [
@@ -1160,7 +1160,7 @@
    ],
    [
     "2026-12-10",
-    22.4201
+    22.4562
    ]
   ],
   "US.SCHF": [
@@ -1642,7 +1642,7 @@
    ],
    [
     "2026-12-10",
-    25.47
+    25.3
    ]
   ],
   "US.SCHO": [
@@ -2124,7 +2124,7 @@
    ],
    [
     "2026-12-10",
-    23.885
+    23.8977
    ]
   ],
   "US.GLDM": [
@@ -2606,7 +2606,7 @@
    ],
    [
     "2026-12-10",
-    74.12
+    73.465
    ]
   ]
  }
