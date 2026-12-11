@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHF": 0.0,
+    "US.SCHZ": 0.5,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "12-10 标普 500 暴跌约 2.9% 到 7,046.57（道指跌 1,587 点），原因是 11 月 CPI 整体回落但核心通胀仍偏高、美联储 12-09 加息并暗示 2027 年还有两次，加上 AI 融资担忧；VIX 收在约 26。今天（12-11）亚欧股市继续下跌（欧洲 Stoxx 600 本周跌幅超 3%），但美股期货小幅反弹约 0.2%，油价因伊朗停火希望下跌约 5.8%；今天也是政府拨款截止日，参议院 12-09 以 45 比 50 否决了拨款法案，有停摆风险。最近一次状态（12-10 16:10）SCHB 27.06，低于约 10 个月均线 28.08 约 3.6%，趋势护栏继续生效，股票上限 40%；护栏短期内翻不回来，所以指令不会因为 regime 翻转被拒绝。大跌后情绪和停摆结果都不确定，不追着一天的涨跌调整，直接写规则基准 40/50/10。前一日标普跌超 2%、VIX 高于 25，用加查档：搜索 7 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）。",
+  "sources": [
+    "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026",
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026",
+    "https://swingfolio.com/daily/us/2026-12-11/morning"
+  ]
+}
