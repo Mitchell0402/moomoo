@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-14T16:10:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-14 的指令",
+    "最大偏离 2.7%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998086.6,
+    "us_cash": 998086.6,
+    "usd_net_cash_power": null,
+    "power": 1997939.9,
+    "total_assets": 999853.3
+  },
+  "ledger_mode": "orders",
+  "nav": 1867.91,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-14",
+    "rationale": "12-11 标普 500 收涨约 0.28% 到 7,066.17，芯片股反弹、纳指涨 1.1%，但油价暴跌约 6%，全周仍是下跌；周末拨款法案已通过、特朗普已签字，政府停摆避开，资金到 3 月 19 日。今天（12-14）美股期货小幅上涨约 0.2%，晚些时候 Oracle 财报是 AI 融资担忧的下一个考验，周二有 11 月 PPI，本周欧洲央行、英国央行、日本央行议息，预期还有加息，美联储本周没有会议。电脑周六凌晨（01:41、03:41）补推了 12-11 的数据，SCHB 27.12，低于约 10 个月均线 28.09 约 3.5%，趋势护栏继续生效，股票上限 40%，短期内不会翻回来。大跌后的反弹不够确认，Oracle 财报前后波动大，不追着一两天的涨跌调整，直接写规则基准 40/50/10。今天是周一，标准档：搜索 4 次、打开网页 0 篇（只读到搜索结果标题和链接，没有摘要正文，数字未交叉核对，均为第三方来源）；每周选股另用 3 次搜索，见 shadows.json。"
+  },
+  "guards": {
+    "trend": {
+      "price": 26.83,
+      "sma": 28.0918,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 26.83,
+    "US.SCHZ": 22.52,
+    "US.SCHF": 24.8,
+    "US.SCHO": 23.93,
+    "US.GLDM": 72.42
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998086.6,
+  "managed_value": 1867.91,
+  "weights": {
+    "US.SCHB": 0.3735,
+    "US.SCHZ": 0.4943,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0775
+  },
+  "max_drift": 0.0265,
+  "drawdown": 0.0716,
+  "market_state": "AFTER_HOURS_BEGIN",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3365,
+        "US.XLF": 0.3251,
+        "US.XLP": 0.3384
+      },
+      "value": 1899.73
+    },
+    "claude_stocks": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1489,
+        "US.GOOGL": 0.1182,
+        "US.XOM": 0.0602,
+        "US.LLY": 0.1305,
+        "US.MSFT": 0.0987,
+        "US.RTX": 0.1108,
+        "US.WMT": 0.1314,
+        "US.PG": 0.1308,
+        "US.JNJ": 0.0706
+      },
+      "value": 1941.16
+    },
+    "claude_sectors": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.XLF": 0.2498,
+        "US.XLV": 0.2011,
+        "US.XLE": 0.1004,
+        "US.XLI": 0.1506,
+        "US.XLK": 0.1468,
+        "US.XLP": 0.1513
+      },
+      "value": 1881.02
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1191,
+        "US.GOOGL": 0.0788,
+        "US.XOM": 0.0702,
+        "US.LLY": 0.1305,
+        "US.MSFT": 0.0987,
+        "US.RTX": 0.1108,
+        "US.WMT": 0.1314,
+        "US.PG": 0.1308,
+        "US.GS": 0.0693,
+        "US.JNJ": 0.0605
+      },
+      "value": 1933.37
+    }
+  },
+  "strategies": {
+    "fixed_100": 1804.77,
+    "fixed_80_20": 1853.17,
+    "fixed_60_40": 1901.58,
+    "fixed_50_50": 1925.79,
+    "trend_100": 1841.49,
+    "trend_80_30": 1871.79,
+    "dual_momentum": 1804.77,
+    "vol_target": 1871.21,
+    "risk_parity": 1986.44,
+    "baseline": 1863.17,
+    "intraday": 1736.52,
+    "nasdaq_100": 1684.63,
+    "sp500_2x": 1579.03,
+    "three_fund": 1875.55,
+    "permanent": 1918.43,
+    "dividend": 2033.16,
+    "managed_futures": 1891.03,
+    "sector_momentum": 1899.73,
+    "claude_stocks": 1941.16,
+    "claude_sectors": 1881.02,
+    "claude_stocks_daily": 1933.37
+  },
+  "benchmark_value": 1901.58
+}
