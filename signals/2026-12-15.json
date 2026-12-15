@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHF": 0,
+    "US.SCHZ": 0.5,
+    "US.SCHO": 0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "维持规则基准 40/50/10 不调整。周一标普 500 跌 1.15% 到 6,984.58（跌破 7,000），科技和银行领跌；Oracle 盘后财报超预期，今早期货约涨 0.4%，但周一早盘的涨幅也曾全部回吐，所以不追。美联储上周已加息，市场预期 1 月可能继续加息，利率路径仍不利于债券，今天美国 PPI 公布，本周欧洲央行、英国央行、日本央行都有议息，不确定性偏高。SCHB 仍低于约 10 个月均线（26.83 对 28.09），趋势护栏把股票上限压在 40%，此时没有足够理由偏离基准；私募信贷再融资压力是潜在风险点，但目前没有数据显示扩散。本次用标准档：10 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。",
+  "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+    "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026",
+    "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+    "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+    "https://www.markets.com/news/oil-price-today-15-december-2026"
+  ]
+}
