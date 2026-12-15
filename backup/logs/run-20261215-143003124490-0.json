@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-15T14:30:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-15 的指令",
+    "最大偏离 2.8%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998086.6,
+    "us_cash": 998086.6,
+    "usd_net_cash_power": null,
+    "power": 1997938.59,
+    "total_assets": 999851.99
+  },
+  "ledger_mode": "orders",
+  "nav": 1866.88,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-15",
+    "rationale": "维持规则基准 40/50/10 不调整。周一标普 500 跌 1.15% 到 6,984.58（跌破 7,000），科技和银行领跌；Oracle 盘后财报超预期，今早期货约涨 0.4%，但周一早盘的涨幅也曾全部回吐，所以不追。美联储上周已加息，市场预期 1 月可能继续加息，利率路径仍不利于债券，今天美国 PPI 公布，本周欧洲央行、英国央行、日本央行都有议息，不确定性偏高。SCHB 仍低于约 10 个月均线（26.83 对 28.09），趋势护栏把股票上限压在 40%，此时没有足够理由偏离基准；私募信贷再融资压力是潜在风险点，但目前没有数据显示扩散。本次用标准档：10 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。"
+  },
+  "guards": {
+    "trend": {
+      "price": 26.685,
+      "sma": 28.0949,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 26.685,
+    "US.SCHZ": 22.5374,
+    "US.SCHF": 24.635,
+    "US.SCHO": 23.9401,
+    "US.GLDM": 73.4301
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998086.6,
+  "managed_value": 1866.88,
+  "weights": {
+    "US.SCHB": 0.3716,
+    "US.SCHZ": 0.495,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0787
+  },
+  "max_drift": 0.0284,
+  "drawdown": 0.0721,
+  "market_state": "AFTERNOON",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3361,
+        "US.XLF": 0.3248,
+        "US.XLP": 0.3391
+      },
+      "value": 1879.95
+    },
+    "claude_stocks": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1497,
+        "US.GOOGL": 0.1185,
+        "US.XOM": 0.0596,
+        "US.LLY": 0.1302,
+        "US.MSFT": 0.0992,
+        "US.RTX": 0.1096,
+        "US.WMT": 0.1313,
+        "US.PG": 0.1315,
+        "US.JNJ": 0.0704
+      },
+      "value": 1919.93
+    },
+    "claude_sectors": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.XLF": 0.2494,
+        "US.XLV": 0.2007,
+        "US.XLE": 0.0997,
+        "US.XLI": 0.1501,
+        "US.XLK": 0.1486,
+        "US.XLP": 0.1515
+      },
+      "value": 1862.98
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-15",
+      "weights": {
+        "US.JPM": 0.1214,
+        "US.GOOGL": 0.0799,
+        "US.XOM": 0.0698,
+        "US.LLY": 0.1295,
+        "US.MSFT": 0.0996,
+        "US.RTX": 0.1087,
+        "US.WMT": 0.1297,
+        "US.PG": 0.1303,
+        "US.GS": 0.0707,
+        "US.JNJ": 0.0603
+      },
+      "value": 1912.64
+    }
+  },
+  "strategies": {
+    "fixed_100": 1795.01,
+    "fixed_80_20": 1845.69,
+    "fixed_60_40": 1896.36,
+    "fixed_50_50": 1921.7,
+    "trend_100": 1842.92,
+    "trend_80_30": 1869.88,
+    "dual_momentum": 1795.01,
+    "vol_target": 1865.97,
+    "risk_parity": 1985.2,
+    "baseline": 1862.54,
+    "intraday": 1717.31,
+    "nasdaq_100": 1686.83,
+    "sp500_2x": 1562.32,
+    "three_fund": 1868.74,
+    "permanent": 1921.7,
+    "dividend": 2007.09,
+    "managed_futures": 1885.08,
+    "sector_momentum": 1879.95,
+    "claude_stocks": 1919.93,
+    "claude_sectors": 1862.98,
+    "claude_stocks_daily": 1912.64
+  },
+  "benchmark_value": 1896.36
+}
