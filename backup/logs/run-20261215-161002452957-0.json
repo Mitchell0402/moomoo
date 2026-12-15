@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-15T16:10:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-15 的指令",
+    "最大偏离 3.0%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998086.6,
+    "us_cash": 998086.6,
+    "usd_net_cash_power": null,
+    "power": 1997933.87,
+    "total_assets": 999847.27
+  },
+  "ledger_mode": "orders",
+  "nav": 1861.73,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-15",
+    "rationale": "维持规则基准 40/50/10 不调整。周一标普 500 跌 1.15% 到 6,984.58（跌破 7,000），科技和银行领跌；Oracle 盘后财报超预期，今早期货约涨 0.4%，但周一早盘的涨幅也曾全部回吐，所以不追。美联储上周已加息，市场预期 1 月可能继续加息，利率路径仍不利于债券，今天美国 PPI 公布，本周欧洲央行、英国央行、日本央行都有议息，不确定性偏高。SCHB 仍低于约 10 个月均线（26.83 对 28.09），趋势护栏把股票上限压在 40%，此时没有足够理由偏离基准；私募信贷再融资压力是潜在风险点，但目前没有数据显示扩散。本次用标准档：10 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。"
+  },
+  "guards": {
+    "trend": {
+      "price": 26.5,
+      "sma": 28.094,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 26.5,
+    "US.SCHZ": 22.54,
+    "US.SCHF": 24.51,
+    "US.SCHO": 23.9499,
+    "US.GLDM": 73.21
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998086.6,
+  "managed_value": 1861.73,
+  "weights": {
+    "US.SCHB": 0.3701,
+    "US.SCHZ": 0.4964,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0786
+  },
+  "max_drift": 0.0299,
+  "drawdown": 0.0747,
+  "market_state": "AFTER_HOURS_BEGIN",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3366,
+        "US.XLF": 0.3246,
+        "US.XLP": 0.3389
+      },
+      "value": 1872.62
+    },
+    "claude_stocks": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1494,
+        "US.GOOGL": 0.1182,
+        "US.XOM": 0.0593,
+        "US.LLY": 0.131,
+        "US.MSFT": 0.0988,
+        "US.RTX": 0.1095,
+        "US.WMT": 0.131,
+        "US.PG": 0.1322,
+        "US.JNJ": 0.0706
+      },
+      "value": 1911.09
+    },
+    "claude_sectors": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.XLF": 0.2496,
+        "US.XLV": 0.2013,
+        "US.XLE": 0.0996,
+        "US.XLI": 0.1501,
+        "US.XLK": 0.1478,
+        "US.XLP": 0.1516
+      },
+      "value": 1852.8
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-15",
+      "weights": {
+        "US.JPM": 0.1212,
+        "US.GOOGL": 0.0796,
+        "US.XOM": 0.0694,
+        "US.LLY": 0.1303,
+        "US.MSFT": 0.0992,
+        "US.RTX": 0.1086,
+        "US.WMT": 0.1294,
+        "US.PG": 0.131,
+        "US.GS": 0.0708,
+        "US.JNJ": 0.0605
+      },
+      "value": 1904.3
+    }
+  },
+  "strategies": {
+    "fixed_100": 1782.57,
+    "fixed_80_20": 1835.78,
+    "fixed_60_40": 1888.99,
+    "fixed_50_50": 1915.6,
+    "trend_100": 1843.13,
+    "trend_80_30": 1866.3,
+    "dual_momentum": 1782.57,
+    "vol_target": 1858.61,
+    "risk_parity": 1982.27,
+    "baseline": 1857.08,
+    "intraday": 1705.41,
+    "nasdaq_100": 1669.48,
+    "sp500_2x": 1539.19,
+    "three_fund": 1860.77,
+    "permanent": 1918.02,
+    "dividend": 1997.25,
+    "managed_futures": 1879.19,
+    "sector_momentum": 1872.62,
+    "claude_stocks": 1911.09,
+    "claude_sectors": 1852.8,
+    "claude_stocks_daily": 1904.3
+  },
+  "benchmark_value": 1888.99
+}
