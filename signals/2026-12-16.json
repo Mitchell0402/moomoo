@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHF": 0,
+    "US.SCHZ": 0.5,
+    "US.SCHO": 0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "维持规则基准 40/50/10 不调整。周二标普 500 跌 1.30%，收盘是 4 月以来最低，道指把今年的涨幅全部跌光，银行股连续下跌；11 月 PPI 总体小幅下降，但核心项目比预期热，市场对 1 月加息的预期升到约 80%。有一个对债券有利的信号：10 年期美债收益率反而降到 9 月以来的低点，说明资金在避险，SCHZ 今天不用调整。VIX 在 22 左右，没到 25，没有触发加查。SCHB 仍低于约 10 个月均线（26.50 对 28.09），股票上限 40%，已经在上限，不能再加；今天美联储议息和零售销售，欧洲央行、英国央行、日本央行本周也都可能加息，在结果出来前不做偏离。本次用标准档：8 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。",
+  "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
+    "https://unusualwhales.com/news/november-ppi-falls-less-than-forecast-2026-12-15",
+    "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
+    "https://kalkine.com/news/general-news/why-the-10-year-treasury-yield-fell-to-its-lowest-since-september-despite-hot-inflation-data",
+    "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485"
+  ]
+}
