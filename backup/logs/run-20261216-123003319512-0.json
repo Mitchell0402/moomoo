@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-16T12:30:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-16 的指令",
+    "最大偏离 2.8%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998086.6,
+    "us_cash": 998086.6,
+    "usd_net_cash_power": null,
+    "power": 1997930.103,
+    "total_assets": 999843.503
+  },
+  "ledger_mode": "orders",
+  "nav": 1858.48,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-16",
+    "rationale": "维持规则基准 40/50/10 不调整。周二标普 500 跌 1.30%，收盘是 4 月以来最低，道指把今年的涨幅全部跌光，银行股连续下跌；11 月 PPI 总体小幅下降，但核心项目比预期热，市场对 1 月加息的预期升到约 80%。有一个对债券有利的信号：10 年期美债收益率反而降到 9 月以来的低点，说明资金在避险，SCHZ 今天不用调整。VIX 在 22 左右，没到 25，没有触发加查。SCHB 仍低于约 10 个月均线（26.50 对 28.09），股票上限 40%，已经在上限，不能再加；今天美联储议息和零售销售，欧洲央行、英国央行、日本央行本周也都可能加息，在结果出来前不做偏离。本次用标准档：8 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。"
+  },
+  "guards": {
+    "trend": {
+      "price": 26.62,
+      "sma": 28.0967,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 26.62,
+    "US.SCHZ": 22.4622,
+    "US.SCHF": 24.405,
+    "US.SCHO": 23.945,
+    "US.GLDM": 71.6201
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998086.6,
+  "managed_value": 1858.48,
+  "weights": {
+    "US.SCHB": 0.3724,
+    "US.SCHZ": 0.4955,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0771
+  },
+  "max_drift": 0.0276,
+  "drawdown": 0.0763,
+  "market_state": "AFTERNOON",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3367,
+        "US.XLF": 0.3247,
+        "US.XLP": 0.3387
+      },
+      "value": 1882.89
+    },
+    "claude_stocks": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1493,
+        "US.GOOGL": 0.1185,
+        "US.XOM": 0.0593,
+        "US.LLY": 0.1302,
+        "US.MSFT": 0.0992,
+        "US.RTX": 0.1073,
+        "US.WMT": 0.1313,
+        "US.PG": 0.1346,
+        "US.JNJ": 0.0703
+      },
+      "value": 1907.28
+    },
+    "claude_sectors": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.XLF": 0.2496,
+        "US.XLV": 0.2013,
+        "US.XLE": 0.0991,
+        "US.XLI": 0.1494,
+        "US.XLK": 0.1491,
+        "US.XLP": 0.1515
+      },
+      "value": 1863.34
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-16",
+      "weights": {
+        "US.JPM": 0.1194,
+        "US.GOOGL": 0.08,
+        "US.XOM": 0.0699,
+        "US.LLY": 0.1294,
+        "US.MSFT": 0.1003,
+        "US.RTX": 0.1092,
+        "US.WMT": 0.1304,
+        "US.PG": 0.1316,
+        "US.GS": 0.0699,
+        "US.JNJ": 0.0596
+      },
+      "value": 1902.06
+    }
+  },
+  "strategies": {
+    "fixed_100": 1790.64,
+    "fixed_80_20": 1840.82,
+    "fixed_60_40": 1891.01,
+    "fixed_50_50": 1916.1,
+    "trend_100": 1836.77,
+    "trend_80_30": 1864.13,
+    "dual_momentum": 1790.64,
+    "vol_target": 1860.72,
+    "risk_parity": 1978.98,
+    "baseline": 1853.01,
+    "intraday": 1704.23,
+    "nasdaq_100": 1684.69,
+    "sp500_2x": 1554.24,
+    "three_fund": 1861.13,
+    "permanent": 1904.72,
+    "dividend": 2002.93,
+    "managed_futures": 1885.44,
+    "sector_momentum": 1882.89,
+    "claude_stocks": 1907.28,
+    "claude_sectors": 1863.34,
+    "claude_stocks_daily": 1902.06
+  },
+  "benchmark_value": 1891.01
+}
