@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-17T16:10:01",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-17 的指令",
+    "最大偏离 2.2%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998086.6,
+    "us_cash": 998086.6,
+    "usd_net_cash_power": null,
+    "power": 1997955.36,
+    "total_assets": 999868.76
+  },
+  "ledger_mode": "orders",
+  "nav": 1884.59,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-17",
+    "rationale": "维持规则基准 40/50/10 不调整。周三标普 500 涨 1.17% 到 6,974.08，芯片股领涨反弹，今早期货纳斯达克再涨近 2%，等美光财报；但这只是前两天下跌后的反弹，标普仍在 7,000 以下。11 月零售销售持平、与预期一致，核心项目偏强；美联储点阵图指向 2027 年还有至少两次加息，美债收益率随股市回升而上行，对 SCHZ 是小幅压力。风险端：最差的垃圾债（CCC 级）信用压力、AI 相关借款人的融资成本在升，今天欧洲央行和英国央行预计加息。SCHB 仍在约 10 个月均线（28.10）下方，股票上限 40% 已经用满，反弹不构成加股票的理由，也不在没有趋势确认的情况下减债加金，所以不偏离基准。本次用标准档：8 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。"
+  },
+  "guards": {
+    "trend": {
+      "price": 27.63,
+      "sma": 28.1042,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 27.63,
+    "US.SCHZ": 22.38,
+    "US.SCHF": 25.03,
+    "US.SCHO": 23.909,
+    "US.GLDM": 73.23
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998086.6,
+  "managed_value": 1884.59,
+  "weights": {
+    "US.SCHB": 0.3812,
+    "US.SCHZ": 0.4869,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0777
+  },
+  "max_drift": 0.0223,
+  "drawdown": 0.0633,
+  "market_state": "AFTER_HOURS_BEGIN",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3359,
+        "US.XLF": 0.3291,
+        "US.XLP": 0.335
+      },
+      "value": 1896.75
+    },
+    "claude_stocks": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1527,
+        "US.GOOGL": 0.1244,
+        "US.XOM": 0.0599,
+        "US.LLY": 0.1271,
+        "US.MSFT": 0.1014,
+        "US.RTX": 0.1064,
+        "US.WMT": 0.1289,
+        "US.PG": 0.1304,
+        "US.JNJ": 0.0689
+      },
+      "value": 1937.43
+    },
+    "claude_sectors": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.XLF": 0.249,
+        "US.XLV": 0.1977,
+        "US.XLE": 0.0997,
+        "US.XLI": 0.1498,
+        "US.XLK": 0.1564,
+        "US.XLP": 0.1475
+      },
+      "value": 1907.53
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-17",
+      "weights": {
+        "US.JPM": 0.1204,
+        "US.GOOGL": 0.0808,
+        "US.XOM": 0.0698,
+        "US.LLY": 0.1299,
+        "US.MSFT": 0.1,
+        "US.RTX": 0.1088,
+        "US.WMT": 0.1303,
+        "US.PG": 0.1301,
+        "US.GS": 0.0698,
+        "US.JNJ": 0.0601
+      },
+      "value": 1931.38
+    }
+  },
+  "strategies": {
+    "fixed_100": 1858.58,
+    "fixed_80_20": 1893.68,
+    "fixed_60_40": 1928.78,
+    "fixed_50_50": 1946.33,
+    "trend_100": 1830.05,
+    "trend_80_30": 1879.7,
+    "dual_momentum": 1858.58,
+    "vol_target": 1898.55,
+    "risk_parity": 1990.31,
+    "baseline": 1880.95,
+    "intraday": 1746.81,
+    "nasdaq_100": 1779.73,
+    "sp500_2x": 1675.42,
+    "three_fund": 1901.93,
+    "permanent": 1924.88,
+    "dividend": 2036.79,
+    "managed_futures": 1918.25,
+    "sector_momentum": 1896.75,
+    "claude_stocks": 1937.43,
+    "claude_sectors": 1907.53,
+    "claude_stocks_daily": 1931.38
+  },
+  "benchmark_value": 1928.78
+}
