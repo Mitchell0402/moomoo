@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHF": 0,
+    "US.SCHZ": 0.5,
+    "US.SCHO": 0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "维持规则基准 40/50/10 不调整。周三标普 500 涨 1.17% 到 6,974.08，芯片股领涨反弹，今早期货纳斯达克再涨近 2%，等美光财报；但这只是前两天下跌后的反弹，标普仍在 7,000 以下。11 月零售销售持平、与预期一致，核心项目偏强；美联储点阵图指向 2027 年还有至少两次加息，美债收益率随股市回升而上行，对 SCHZ 是小幅压力。风险端：最差的垃圾债（CCC 级）信用压力、AI 相关借款人的融资成本在升，今天欧洲央行和英国央行预计加息。SCHB 仍在约 10 个月均线（28.10）下方，股票上限 40% 已经用满，反弹不构成加股票的理由，也不在没有趋势确认的情况下减债加金，所以不偏离基准。本次用标准档：8 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。",
+  "sources": [
+    "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026",
+    "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
+    "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+    "https://www.kitco.com/news/off-the-wire/2026-12-16/riskiest-us-junk-bonds-signal-mounting-distress-fuel-broader-credit",
+    "https://finance.yahoo.com/markets/commodities/articles/gold-bitcoin-face-first-triple-190929011.html"
+  ]
+}
