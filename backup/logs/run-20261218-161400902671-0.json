@@ -1,0 +1,174 @@
+{
+  "time": "2026-12-18T16:13:59",
+  "mode": "execute",
+  "notes": [
+    "采用 Claude 2026-12-18 的指令",
+    "最大偏离 2.4%，未超过 5%，今天不交易"
+  ],
+  "orders": [],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHZ": 0.5,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998089.855,
+    "us_cash": 998089.855,
+    "usd_net_cash_power": null,
+    "power": 1997968.39,
+    "total_assets": 999878.535
+  },
+  "ledger_mode": "orders",
+  "nav": 1890.57,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "below",
+    "targets": {
+      "US.SCHB": 0.4,
+      "US.SCHZ": 0.5,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.35,
+        0.4
+      ],
+      "bond": [
+        0.45,
+        0.55
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "signal": {
+    "date": "2026-12-18",
+    "rationale": "维持规则基准 40/50/10 不调整。周四标普 500 暴涨 3.19%，纳斯达克涨 4.14%，费城半导体指数涨约 8.7%（英伟达涨超 12%），油价因海湾油轮遭袭收涨约 4%，美债收益率连涨两天，欧洲央行加息、英国央行按兵不动，今天日本央行加息到 1.50%；今天是三重到期日，美光因业绩展望下跌，纳指期货小幅走低。SCHB 昨天的价格已经逼近约 10 个月均线（28.07 对 28.11，只差约 0.2%）：如果今天或下周收盘站回均线上方，规则基准会翻成 70/20/10，按「均线下方」写的指令会被程序按设计拒绝并改用新基准，所以我不预先押这次翻转，今天仍按现在的区间写基准。一天暴涨加利率和油价上行，是追高和减债的反面理由都不强的时候，没有理由偏离基准；风险是均线附近反复翻转（12-04 就发生过），需要注意电脑是否开着。本次用加查档（前一日标普涨幅超过 2%）：9 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。注：今天 8:07 的定时任务因故障中断，这份指令到美东约 14:05 才补写，12:13 和 12:30 两次运行用的是 12-17 的同样基准指令。"
+  },
+  "guards": {
+    "trend": {
+      "price": 28.04,
+      "sma": 28.1132,
+      "below": true
+    },
+    "stock_cap": 0.4,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 28.04,
+    "US.SCHZ": 22.32,
+    "US.SCHF": 25.05,
+    "US.SCHO": 23.83,
+    "US.GLDM": 72.12
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998089.855,
+  "managed_value": 1890.57,
+  "weights": {
+    "US.SCHB": 0.3856,
+    "US.SCHZ": 0.484,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0763
+  },
+  "max_drift": 0.0237,
+  "drawdown": 0.0603,
+  "market_state": "AFTER_HOURS_BEGIN",
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3334,
+        "US.XLF": 0.3303,
+        "US.XLP": 0.3363
+      },
+      "value": 1913.47
+    },
+    "claude_stocks": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.JPM": 0.1523,
+        "US.GOOGL": 0.1239,
+        "US.XOM": 0.0607,
+        "US.LLY": 0.1245,
+        "US.MSFT": 0.103,
+        "US.RTX": 0.1077,
+        "US.WMT": 0.129,
+        "US.PG": 0.1305,
+        "US.JNJ": 0.0683
+      },
+      "value": 1963.05
+    },
+    "claude_sectors": {
+      "since": "2026-12-14",
+      "weights": {
+        "US.XLF": 0.249,
+        "US.XLV": 0.1955,
+        "US.XLE": 0.1008,
+        "US.XLI": 0.1501,
+        "US.XLK": 0.1571,
+        "US.XLP": 0.1475
+      },
+      "value": 1931.13
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-17",
+      "weights": {
+        "US.JPM": 0.1201,
+        "US.GOOGL": 0.0804,
+        "US.XOM": 0.0708,
+        "US.LLY": 0.1272,
+        "US.MSFT": 0.1016,
+        "US.RTX": 0.1102,
+        "US.WMT": 0.1304,
+        "US.PG": 0.1302,
+        "US.GS": 0.0696,
+        "US.JNJ": 0.0596
+      },
+      "value": 1957.33
+    }
+  },
+  "strategies": {
+    "fixed_100": 1886.16,
+    "fixed_80_20": 1914.65,
+    "fixed_60_40": 1943.15,
+    "fixed_50_50": 1957.39,
+    "trend_100": 1825.14,
+    "trend_80_30": 1884.44,
+    "dual_momentum": 1886.16,
+    "vol_target": 1912.98,
+    "risk_parity": 1993.1,
+    "baseline": 1886.69,
+    "intraday": 1769.92,
+    "nasdaq_100": 1806.53,
+    "sp500_2x": 1724.73,
+    "three_fund": 1914.33,
+    "permanent": 1921.9,
+    "dividend": 2068.22,
+    "managed_futures": 1931.8,
+    "sector_momentum": 1913.47,
+    "claude_stocks": 1963.05,
+    "claude_sectors": 1931.13,
+    "claude_stocks_daily": 1957.33
+  },
+  "benchmark_value": 1943.15
+}
