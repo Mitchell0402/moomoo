@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "targets": {
     "US.SCHB": 0.4,
     "US.SCHF": 0,
@@ -7,12 +7,12 @@
     "US.SCHO": 0,
     "US.GLDM": 0.1
   },
-  "rationale": "维持规则基准 40/50/10 不调整。周三标普 500 涨 1.17% 到 6,974.08，芯片股领涨反弹，今早期货纳斯达克再涨近 2%，等美光财报；但这只是前两天下跌后的反弹，标普仍在 7,000 以下。11 月零售销售持平、与预期一致，核心项目偏强；美联储点阵图指向 2027 年还有至少两次加息，美债收益率随股市回升而上行，对 SCHZ 是小幅压力。风险端：最差的垃圾债（CCC 级）信用压力、AI 相关借款人的融资成本在升，今天欧洲央行和英国央行预计加息。SCHB 仍在约 10 个月均线（28.10）下方，股票上限 40% 已经用满，反弹不构成加股票的理由，也不在没有趋势确认的情况下减债加金，所以不偏离基准。本次用标准档：8 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。",
+  "rationale": "维持规则基准 40/50/10 不调整。周四标普 500 暴涨 3.19%，纳斯达克涨 4.14%，费城半导体指数涨约 8.7%（英伟达涨超 12%），油价因海湾油轮遭袭收涨约 4%，美债收益率连涨两天，欧洲央行加息、英国央行按兵不动，今天日本央行加息到 1.50%；今天是三重到期日，美光因业绩展望下跌，纳指期货小幅走低。SCHB 昨天的价格已经逼近约 10 个月均线（28.07 对 28.11，只差约 0.2%）：如果今天或下周收盘站回均线上方，规则基准会翻成 70/20/10，按「均线下方」写的指令会被程序按设计拒绝并改用新基准，所以我不预先押这次翻转，今天仍按现在的区间写基准。一天暴涨加利率和油价上行，是追高和减债的反面理由都不强的时候，没有理由偏离基准；风险是均线附近反复翻转（12-04 就发生过），需要注意电脑是否开着。本次用加查档（前一日标普涨幅超过 2%）：9 次搜索、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。注：今天 8:07 的定时任务因故障中断，这份指令到美东约 14:05 才补写，12:13 和 12:30 两次运行用的是 12-17 的同样基准指令。",
   "sources": [
-    "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026",
-    "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
-    "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-    "https://www.kitco.com/news/off-the-wire/2026-12-16/riskiest-us-junk-bonds-signal-mounting-distress-fuel-broader-credit",
-    "https://finance.yahoo.com/markets/commodities/articles/gold-bitcoin-face-first-triple-190929011.html"
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-17",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+    "https://financefeeds.com/oil-price-today-brent-89-thursday-tankers-hit-near-fujairah-basra-bull-93-bear-83/",
+    "https://finscans.com/news/2026/12/18/boj-lifts-rates-to-150-in-31-year-high-signals-further",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
   ]
 }
