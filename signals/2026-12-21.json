@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "targets": {
+    "US.SCHB": 0.4,
+    "US.SCHF": 0,
+    "US.SCHZ": 0.5,
+    "US.SCHO": 0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "维持规则基准 40/50/10 不调整。上周五标普 500 涨 1.46% 到 7,301.33，三天连涨是去年 4 月以来最好的三天，全周约涨 3.3%，周五的涨幅不靠芯片股（美光下跌）；今天期货小幅走高，圣诞周开始，本周三有美国 11 月 PCE 通胀和第三季度 GDP 终值一起公布，周四提前收盘。风险面没有消失：美联储 1 月继续加息的概率仍在约 80%，10 年期美债收益率在 5% 附近，海湾油轮遭袭让布伦特维持在 90 美元上下，信用市场里高收益债利差较低点明显走阔，AI 相关借款人的融资成本上升。SCHB 上周五收盘 28.04，仍比约 10 个月均线 28.11 低约 0.3%，趋势护栏还没解除，股票上限 40% 已经用满。均线几乎贴着价格，今天或本周任何一天收盘站回均线上方，规则基准就会翻成 70/20/10，按「均线下方」写的指令会被程序按设计拒绝改用新基准，所以我不预先押这次翻转。本次用标准档：9 次搜索（每日 6 次，每周选股复核 3 次）、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。",
+  "sources": [
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
+    "https://thebostonreport.com/2026/12/19/sp-500-gains-3-3-for-the-week-after-its-best-three-days-since-april-2025/",
+    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/",
+    "https://www.tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+  ]
+}
