@@ -1,0 +1,191 @@
+{
+  "time": "2026-12-21T10:30:00",
+  "mode": "execute",
+  "notes": [
+    "Claude 的指令被拒绝：股票合计 40% 不在今天基准允许的 65%–75% 之间；债券合计 50% 不在今天基准允许的 15%–25% 之间。用今天的规则基准"
+  ],
+  "orders": [
+    {
+      "order_id": "876639",
+      "code": "US.SCHZ",
+      "side": "SELL",
+      "qty": 25,
+      "price": 22.23
+    },
+    {
+      "order_id": "876640",
+      "code": "US.SCHB",
+      "side": "BUY",
+      "qty": 20,
+      "price": 28.21
+    }
+  ],
+  "trd_env": "SIMULATE",
+  "targets": {
+    "US.SCHB": 0.7,
+    "US.SCHZ": 0.2,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "acc_id": 2863134,
+  "funds": {
+    "cash": 998089.855,
+    "us_cash": 998089.855,
+    "usd_net_cash_power": null,
+    "power": 1997967.5,
+    "total_assets": 999877.645
+  },
+  "ledger_mode": "orders",
+  "nav": 1890.42,
+  "nav_units": 1.0,
+  "peak_nav": 2011.98,
+  "net_deposits": 0.0,
+  "baseline": {
+    "regime": "above",
+    "targets": {
+      "US.SCHB": 0.7,
+      "US.SCHZ": 0.2,
+      "US.SCHF": 0.0,
+      "US.SCHO": 0.0,
+      "US.GLDM": 0.1
+    },
+    "band": 0.05,
+    "ranges": {
+      "stock": [
+        0.65,
+        0.75
+      ],
+      "bond": [
+        0.15,
+        0.25
+      ],
+      "gold": [
+        0.05,
+        0.15
+      ]
+    }
+  },
+  "guards": {
+    "trend": {
+      "price": 28.1499,
+      "sma": 28.1219,
+      "below": false
+    },
+    "stock_cap": 1.0,
+    "drawdown_brake": false
+  },
+  "daily_used": 0.0,
+  "prices": {
+    "US.SCHB": 28.1499,
+    "US.SCHZ": 22.275,
+    "US.SCHF": 25.1899,
+    "US.SCHO": 23.815,
+    "US.GLDM": 71.535
+  },
+  "ledger_cash": 102.17,
+  "holdings": {
+    "US.SCHB": 26.0,
+    "US.SCHZ": 41.0,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 2.0
+  },
+  "account_cash": 998089.855,
+  "managed_value": 1890.42,
+  "weights": {
+    "US.SCHB": 0.3872,
+    "US.SCHZ": 0.4831,
+    "US.SCHF": 0.0,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.0757
+  },
+  "max_drift": 0.3128,
+  "drawdown": 0.0604,
+  "market_state": "AFTERNOON",
+  "funds_after_sells": {
+    "cash": 998645.73,
+    "us_cash": 998645.73,
+    "usd_net_cash_power": null,
+    "power": 1998522.95,
+    "total_assets": 999877.22
+  },
+  "portfolios": {
+    "sector_momentum": {
+      "since": "2026-12",
+      "weights": {
+        "US.XLV": 0.3357,
+        "US.XLF": 0.3328,
+        "US.XLP": 0.3314
+      },
+      "value": 1893.37
+    },
+    "claude_stocks": {
+      "since": "2026-12-21",
+      "weights": {
+        "US.JPM": 0.15,
+        "US.GOOGL": 0.12,
+        "US.XOM": 0.06,
+        "US.LLY": 0.13,
+        "US.MSFT": 0.1,
+        "US.RTX": 0.11,
+        "US.WMT": 0.13,
+        "US.PG": 0.13,
+        "US.JNJ": 0.07
+      },
+      "value": 1976.13
+    },
+    "claude_sectors": {
+      "since": "2026-12-21",
+      "weights": {
+        "US.XLF": 0.25,
+        "US.XLV": 0.2,
+        "US.XLE": 0.1,
+        "US.XLI": 0.15,
+        "US.XLK": 0.15,
+        "US.XLP": 0.15
+      },
+      "value": 1921.78
+    },
+    "claude_stocks_daily": {
+      "since": "2026-12-21",
+      "weights": {
+        "US.JPM": 0.12,
+        "US.GOOGL": 0.08,
+        "US.XOM": 0.09,
+        "US.LLY": 0.13,
+        "US.MSFT": 0.1,
+        "US.RTX": 0.11,
+        "US.WMT": 0.13,
+        "US.PG": 0.13,
+        "US.GS": 0.07,
+        "US.JNJ": 0.04
+      },
+      "value": 1966.07
+    }
+  },
+  "strategies": {
+    "fixed_100": 1893.55,
+    "fixed_80_20": 1919.75,
+    "fixed_60_40": 1945.95,
+    "fixed_50_50": 1959.05,
+    "trend_100": 1821.46,
+    "trend_80_30": 1884.01,
+    "dual_momentum": 1893.55,
+    "vol_target": 1915.83,
+    "risk_parity": 1991.87,
+    "baseline": 1886.28,
+    "intraday": 1764.01,
+    "nasdaq_100": 1799.28,
+    "sp500_2x": 1741.59,
+    "three_fund": 1918.85,
+    "permanent": 1917.01,
+    "dividend": 2058.25,
+    "managed_futures": 1934.26,
+    "sector_momentum": 1893.37,
+    "claude_stocks": 1976.13,
+    "claude_sectors": 1921.78,
+    "claude_stocks_daily": 1966.07
+  },
+  "benchmark_value": 1945.95
+}
