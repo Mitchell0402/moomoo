@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "targets": {
-    "US.SCHB": 0.4,
-    "US.SCHF": 0,
-    "US.SCHZ": 0.5,
-    "US.SCHO": 0,
+    "US.SCHB": 0.7,
+    "US.SCHF": 0.0,
+    "US.SCHZ": 0.2,
+    "US.SCHO": 0.0,
     "US.GLDM": 0.1
   },
-  "rationale": "维持规则基准 40/50/10 不调整。上周五标普 500 涨 1.46% 到 7,301.33，三天连涨是去年 4 月以来最好的三天，全周约涨 3.3%，周五的涨幅不靠芯片股（美光下跌）；今天期货小幅走高，圣诞周开始，本周三有美国 11 月 PCE 通胀和第三季度 GDP 终值一起公布，周四提前收盘。风险面没有消失：美联储 1 月继续加息的概率仍在约 80%，10 年期美债收益率在 5% 附近，海湾油轮遭袭让布伦特维持在 90 美元上下，信用市场里高收益债利差较低点明显走阔，AI 相关借款人的融资成本上升。SCHB 上周五收盘 28.04，仍比约 10 个月均线 28.11 低约 0.3%，趋势护栏还没解除，股票上限 40% 已经用满。均线几乎贴着价格，今天或本周任何一天收盘站回均线上方，规则基准就会翻成 70/20/10，按「均线下方」写的指令会被程序按设计拒绝改用新基准，所以我不预先押这次翻转。本次用标准档：9 次搜索（每日 6 次，每周选股复核 3 次）、0 次打开网页；只读了搜索结果的标题和链接，没有读正文，数字为第三方未交叉核对的数据。",
+  "rationale": "写规则基准 70/20/10。昨天 SCHB 收 28.19，站上约 10 个月均线 28.12，趋势护栏解除，规则基准翻回 70/20/10，昨天按下方写的指令被拒绝是预期内的。今天的标题：芯片股上涨暂停，纳指期货明显走弱，10 年期美债收益率在 5% 上方，市场对 1 月加息定价约 85%，美元指数在 106 上方，布伦特原油回到 92 美元附近（海湾油轮袭击），金价在 3,600 美元附近承压；高收益债利差处在去年 4 月以来的高位。本周是圣诞缩短周：周三 PCE 和三季度 GDP 终值，周四提前收盘，周五休市，PCE 同比约 3.3%。利率、通胀和信用都偏紧，但 SCHB 离均线只有约 0.2%，没有足够理由偏离基准；如果期货走弱让 SCHB 跌回均线下，基准会再翻回 40/50/10，我的指令会被拒绝并改用基准，这是设计行为。标准档：搜索 6 次，打开网页 0 篇。只读了搜索结果的标题和链接，没有打开正文，数字来自第三方转载、未交叉核对。",
   "sources": [
-    "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
-    "https://thebostonreport.com/2026/12/19/sp-500-gains-3-3-for-the-week-after-its-best-three-days-since-april-2025/",
-    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-    "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/",
-    "https://www.tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+    "https://finscans.com/news/2026/12/22/us-dollar-index-holds-above-10600-as-markets-price-85",
+    "https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
+    "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026",
+    "https://www.cmegroup.com/videos/2026/12/18/pce-inflation-at-3-3-and-q3-gdp-headline-a-holiday-week-12-18-.html"
   ]
 }
