@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "targets": {
     "US.SCHB": 0.7,
     "US.SCHF": 0.0,
@@ -7,12 +7,12 @@
     "US.SCHO": 0.0,
     "US.GLDM": 0.1
   },
-  "rationale": "写规则基准 70/20/10。昨天 SCHB 收 28.19，站上约 10 个月均线 28.12，趋势护栏解除，规则基准翻回 70/20/10，昨天按下方写的指令被拒绝是预期内的。今天的标题：芯片股上涨暂停，纳指期货明显走弱，10 年期美债收益率在 5% 上方，市场对 1 月加息定价约 85%，美元指数在 106 上方，布伦特原油回到 92 美元附近（海湾油轮袭击），金价在 3,600 美元附近承压；高收益债利差处在去年 4 月以来的高位。本周是圣诞缩短周：周三 PCE 和三季度 GDP 终值，周四提前收盘，周五休市，PCE 同比约 3.3%。利率、通胀和信用都偏紧，但 SCHB 离均线只有约 0.2%，没有足够理由偏离基准；如果期货走弱让 SCHB 跌回均线下，基准会再翻回 40/50/10，我的指令会被拒绝并改用基准，这是设计行为。标准档：搜索 6 次，打开网页 0 篇。只读了搜索结果的标题和链接，没有打开正文，数字来自第三方转载、未交叉核对。",
+  "rationale": "写规则基准 70/20/10。注意：电脑 12-22 因 OpenD 没开，4 次运行都失败，status.json 还是 12-21 收盘的数据，所以基准按 12-21 的趋势状态（SCHB 28.19 略高于均线 28.12）算，今天 SCHB 价格我没法确认。昨天标普 -0.42% 收 7,318.07，半导体指数 -4.57%（国会通过限制对华 AI 芯片销售的法案、英伟达被降级），原油上行，布伦特约 93 美元（报道称特朗普排除立刻攻击伊朗）。今天早盘期货小涨，等待 11 月 PCE（市场预期同比约 3.3%）和三季度 GDP 终值；10 年期美债收益率在 5% 附近，市场对 1 月加息定价约 83%，美元指数在 106 上方；明天提前收盘，周五休市。利率和通胀数据都在风口上，且趋势线贴得很近，没有足够理由偏离基准；若 SCHB 跌回均线下，基准会翻成 40/50/10，我的指令会被拒绝并改用基准，这是设计行为。标准档：搜索 4 次，打开网页 0 篇。只读了搜索结果的标题和链接，没有打开正文，数字来自第三方转载、未交叉核对。",
   "sources": [
-    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-    "https://finscans.com/news/2026/12/22/us-dollar-index-holds-above-10600-as-markets-price-85",
-    "https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
-    "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026",
-    "https://www.cmegroup.com/videos/2026/12/18/pce-inflation-at-3-3-and-q3-gdp-headline-a-holiday-week-12-18-.html"
+    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+    "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "https://finscans.com/news/2026/12/23/us-dollar-index-holds-at-10620-as-fed-hike-bets-reach-827",
+    "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
   ]
 }

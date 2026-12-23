@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23",
+  "targets": {
+    "US.SCHB": 0.7,
+    "US.SCHF": 0.0,
+    "US.SCHZ": 0.2,
+    "US.SCHO": 0.0,
+    "US.GLDM": 0.1
+  },
+  "rationale": "写规则基准 70/20/10。注意：电脑 12-22 因 OpenD 没开，4 次运行都失败，status.json 还是 12-21 收盘的数据，所以基准按 12-21 的趋势状态（SCHB 28.19 略高于均线 28.12）算，今天 SCHB 价格我没法确认。昨天标普 -0.42% 收 7,318.07，半导体指数 -4.57%（国会通过限制对华 AI 芯片销售的法案、英伟达被降级），原油上行，布伦特约 93 美元（报道称特朗普排除立刻攻击伊朗）。今天早盘期货小涨，等待 11 月 PCE（市场预期同比约 3.3%）和三季度 GDP 终值；10 年期美债收益率在 5% 附近，市场对 1 月加息定价约 83%，美元指数在 106 上方；明天提前收盘，周五休市。利率和通胀数据都在风口上，且趋势线贴得很近，没有足够理由偏离基准；若 SCHB 跌回均线下，基准会翻成 40/50/10，我的指令会被拒绝并改用基准，这是设计行为。标准档：搜索 4 次，打开网页 0 篇。只读了搜索结果的标题和链接，没有打开正文，数字来自第三方转载、未交叉核对。",
+  "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+    "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "https://finscans.com/news/2026/12/23/us-dollar-index-holds-at-10620-as-fed-hike-bets-reach-827",
+    "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
+  ]
+}
